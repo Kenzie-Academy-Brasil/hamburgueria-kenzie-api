@@ -14,13 +14,28 @@ Este é o backend da aplicação <b>Hamburgueria Kenzie V2</b> -  O objetivo des
 
 A API tem um total de 3 endpoints,  podendo cadastrar seu usuario, realizar login e busca de produtos. <br/>
 
-<a href="https://insomnia.rest/run/?label=Hamburgueria%20Kenzie%20V2&uri=https%3A%2F%2Fgithub.com%2FKenzie-Academy-Brasil-Developers%2Fhamburgueria-kenzie-version-2%2Fblob%2Fmain%2Finsomnia_hamburgueria.json" target="_blank"><img src="https://insomnia.rest/images/run.svg" alt="Run in Insomnia"></a>
+<a href="https://insomnia.rest/run/?label=Hamburgueria%20Kenzie%20V2&uri=https%3A%2F%2Fgithub.com%2FKenzie-Academy-Brasil%2Fhamburgueria-kenzie-api%2Fblob%2Fmain%2Finsomnia_hamburgueria.json" target="_blank"><img src="https://insomnia.rest/images/run.svg" alt="Run in Insomnia"></a>
 
 <blockquote> Para importar o JSON no Insomnia é só clicar no botão "Run in Insomnia". Depois é só seguir os passos que ele irá importar todos os endpoints em seu insomnia.
 </blockquote>
 <br>
 
-A url base da API é https://hamburgueria-kenzie-v2.herokuapp.com
+A url base da API é https://hamburgueria-kenzie-v2-9391178150.us-east1.run.app
+
+Os cadastros são apagados quando o servidor reinicia.
+
+## **Como rodar a sua própria cópia**
+
+Use o Node 18 ou o Node 22 (a API não roda no Node 26).
+
+```bash
+npm install
+node server.js
+```
+
+A API sobe em http://localhost:3001, ou na porta definida na variável `PORT`.
+
+Esta versão corrige falhas da original: só as rotas documentadas abaixo respondem (a rota `/db`, que mostrava todos os cadastros, foi bloqueada), os produtos são somente leitura e a chave dos tokens é gerada a cada início do servidor.
 
 <h2 align ='center'> Criação de usuário </h2>
 
